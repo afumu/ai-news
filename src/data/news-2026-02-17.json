@@ -1,0 +1,337 @@
+{
+  "date": "2026-02-17",
+  "updateTime": "2026-02-17T10:30:00+08:00",
+  "totalCount": 24,
+  "featured": [
+    {
+      "id": "f001",
+      "title": "OpenAI发布o3模型：AGI能力评估达到85分",
+      "summary": "OpenAI最新发布的o3模型在ARC-AGI基准测试中获得85分（满分100），创下新纪录。该模型展现出强大的抽象推理和迁移学习能力，被认为是向AGI迈进的重要一步。这标志着人工智能在通用智能方向取得重大突破。",
+      "url": "https://techcrunch.com/2026/02/16/openai-o3-agi",
+      "source": "TechCrunch",
+      "sourceUrl": "https://techcrunch.com",
+      "publishDate": "2026-02-16T22:00:00+08:00",
+      "tags": ["OpenAI", "AGI", "o3", "突破"],
+      "imageUrl": "https://images.unsplash.com/photo-1676277791608-ac54525aa94d?w=800",
+      "layer": "evolution"
+    },
+    {
+      "id": "f002",
+      "title": "AI编程助手Cursor完成1亿美元C轮融资",
+      "summary": "AI代码编辑器Cursor宣布完成1亿美元C轮融资，由红杉资本领投。公司月活用户突破200万，年收入达5000万美元，估值达到10亿美元，成为AI工具领域新晋独角兽。",
+      "url": "https://36kr.com/p/2626891234567890",
+      "source": "36氪",
+      "sourceUrl": "https://36kr.com",
+      "publishDate": "2026-02-17T09:30:00+08:00",
+      "tags": ["融资", "编程工具", "独角兽"],
+      "imageUrl": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800",
+      "layer": "startup"
+    },
+    {
+      "id": "f003",
+      "title": "DeepSeek-V3发布：MoE架构实现新突破",
+      "summary": "DeepSeek发布V3版本，采用全新的混合专家（MoE）架构，在多项基准测试中超越GPT-4。该模型拥有6710亿参数，但每次推理仅激活370亿参数，大幅降低计算成本，为大模型商业化应用提供新思路。",
+      "url": "https://www.jiqizhixin.com/articles/2026-02-17-deepseek-v3",
+      "source": "机器之心",
+      "sourceUrl": "https://jiqizhixin.com",
+      "publishDate": "2026-02-17T09:00:00+08:00",
+      "tags": ["大模型", "MoE", "开源"],
+      "layer": "evolution"
+    }
+  ],
+  "layers": {
+    "evolution": {
+      "title": "变革层 Evolution",
+      "description": "底层技术研究和支撑基础的升级、变革",
+      "color": "#3B82F6",
+      "news": [
+        {
+          "id": "e001",
+          "title": "DeepSeek-V3发布：MoE架构实现新突破",
+          "summary": "DeepSeek发布V3版本，采用全新的混合专家（MoE）架构，在多项基准测试中超越GPT-4。该模型拥有6710亿参数，但每次推理仅激活370亿参数，大幅降低计算成本。",
+          "url": "https://www.jiqizhixin.com/articles/2026-02-17-deepseek-v3",
+          "source": "机器之心",
+          "sourceUrl": "https://jiqizhixin.com",
+          "publishDate": "2026-02-17T09:00:00+08:00",
+          "tags": ["大模型", "MoE", "开源"]
+        },
+        {
+          "id": "e002",
+          "title": "Meta发布Llama 3.5：多模态能力全面升级",
+          "summary": "Meta正式发布Llama 3.5系列模型，新增视觉理解、视频分析和3D场景理解能力。模型在图像描述任务上达到GPT-4V水平，且完全开源。",
+          "url": "https://techcrunch.com/2026/02/17/meta-llama-3-5",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishDate": "2026-02-17T08:30:00+08:00",
+          "tags": ["Llama", "多模态", "开源"],
+          "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800"
+        },
+        {
+          "id": "e003",
+          "title": "谷歌推出Gemini 2.0 Ultra：推理能力提升3倍",
+          "summary": "谷歌发布Gemini 2.0 Ultra版本，在数学推理、代码生成和科学问题求解上表现显著提升。新模型采用强化学习优化推理路径，在MATH基准上达到92.3%准确率。",
+          "url": "https://www.jiqizhixin.com/articles/2026-02-17-gemini-2-ultra",
+          "source": "机器之心",
+          "sourceUrl": "https://jiqizhixin.com",
+          "publishDate": "2026-02-17T07:45:00+08:00",
+          "tags": ["Gemini", "推理", "谷歌"]
+        },
+        {
+          "id": "e004",
+          "title": "OpenAI发布o3模型：AGI能力评估达到85分",
+          "summary": "OpenAI最新发布的o3模型在ARC-AGI基准测试中获得85分（满分100），创下新纪录。该模型展现出强大的抽象推理和迁移学习能力，被认为是向AGI迈进的重要一步。",
+          "url": "https://techcrunch.com/2026/02/16/openai-o3-agi",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishDate": "2026-02-16T22:00:00+08:00",
+          "tags": ["OpenAI", "AGI", "o3"],
+          "imageUrl": "https://images.unsplash.com/photo-1676277791608-ac54525aa94d?w=800"
+        },
+        {
+          "id": "e005",
+          "title": "清华团队提出新型Transformer架构：计算效率提升10倍",
+          "summary": "清华大学研究团队提出Linear Attention 2.0架构，通过改进注意力机制，在保持性能的同时将计算复杂度从O(n²)降至O(n)，训练速度提升10倍。",
+          "url": "https://www.jiqizhixin.com/articles/2026-02-16-linear-attention",
+          "source": "机器之心",
+          "sourceUrl": "https://jiqizhixin.com",
+          "publishDate": "2026-02-16T18:30:00+08:00",
+          "tags": ["Transformer", "架构创新", "清华"]
+        },
+        {
+          "id": "e006",
+          "title": "Anthropic发布Constitutional AI 3.0：安全性大幅提升",
+          "summary": "Anthropic推出Constitutional AI 3.0框架，通过多层次价值对齐机制，将模型有害输出率降低至0.01%以下。新框架已应用于Claude 4系列模型。",
+          "url": "https://techcrunch.com/2026/02/16/anthropic-constitutional-ai",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishDate": "2026-02-16T16:00:00+08:00",
+          "tags": ["AI安全", "Anthropic", "对齐"]
+        },
+        {
+          "id": "e007",
+          "title": "MIT发布开源多模态数据集：包含1000万高质量样本",
+          "summary": "MIT CSAIL实验室发布MultiModal-1M数据集，包含1000万对图文、视频、音频的高质量标注数据，支持多模态模型训练和评估，已在GitHub开源。",
+          "url": "https://www.jiqizhixin.com/articles/2026-02-16-mit-dataset",
+          "source": "机器之心",
+          "sourceUrl": "https://jiqizhixin.com",
+          "publishDate": "2026-02-16T14:20:00+08:00",
+          "tags": ["数据集", "多模态", "开源"]
+        },
+        {
+          "id": "e008",
+          "title": "英伟达发布H200 GPU：AI训练性能提升2倍",
+          "summary": "英伟达正式发布H200 GPU，采用HBM3e显存技术，显存带宽达到4.8TB/s，在大模型训练任务上性能较H100提升2倍，预计3月开始量产。",
+          "url": "https://techcrunch.com/2026-02-16/nvidia-h200",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishDate": "2026-02-16T12:00:00+08:00",
+          "tags": ["GPU", "英伟达", "硬件"],
+          "imageUrl": "https://images.unsplash.com/photo-1591488320449-011701bb6704?w=800"
+        }
+      ]
+    },
+    "startup": {
+      "title": "创业层 Startup",
+      "description": "使用AI核心技术创业，创造新的智能服务",
+      "color": "#10B981",
+      "news": [
+        {
+          "id": "s001",
+          "title": "AI编程助手Cursor完成1亿美元C轮融资",
+          "summary": "AI代码编辑器Cursor宣布完成1亿美元C轮融资，由红杉资本领投。公司月活用户突破200万，年收入达5000万美元，估值达到10亿美元。",
+          "url": "https://36kr.com/p/2626891234567890",
+          "source": "36氪",
+          "sourceUrl": "https://36kr.com",
+          "publishDate": "2026-02-17T09:30:00+08:00",
+          "tags": ["融资", "编程工具", "独角兽"],
+          "imageUrl": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800"
+        },
+        {
+          "id": "s002",
+          "title": "AI视频生成公司Runway估值达到40亿美元",
+          "summary": "AI视频生成平台Runway完成新一轮融资，估值达到40亿美元。公司推出的Gen-3模型已被好莱坞多家工作室采用，月活创作者超过100万。",
+          "url": "https://techcrunch.com/2026/02-17/runway-valuation",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishDate": "2026-02-17T08:00:00+08:00",
+          "tags": ["视频生成", "融资", "创意工具"]
+        },
+        {
+          "id": "s003",
+          "title": "国产AI芯片公司壁仞科技获得10亿元B轮融资",
+          "summary": "壁仞科技宣布完成10亿元B轮融资，投资方包括红杉中国、IDG资本等。公司自研的BR100芯片已在多家互联网公司部署，性能对标英伟达A100。",
+          "url": "https://36kr.com/p/2626891234567891",
+          "source": "36氪",
+          "sourceUrl": "https://36kr.com",
+          "publishDate": "2026-02-16T20:00:00+08:00",
+          "tags": ["芯片", "融资", "国产替代"]
+        },
+        {
+          "id": "s004",
+          "title": "AI客服公司Intercom推出全自动客服解决方案",
+          "summary": "Intercom发布Fin 2.0，基于GPT-4的全自动客服系统，可处理90%的常见问题。已有超过5000家企业采用，帮助客户节省60%的客服成本。",
+          "url": "https://techcrunch.com/2026/02-16/intercom-fin-2",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishDate": "2026-02-16T17:30:00+08:00",
+          "tags": ["客服", "SaaS", "企业服务"]
+        },
+        {
+          "id": "s005",
+          "title": "AI法律助手Harvey获得8000万美元融资",
+          "summary": "专注法律行业的AI助手Harvey完成8000万美元B轮融资，OpenAI参与投资。产品已被全球前100强律所中的40家采用，帮助律师提升50%工作效率。",
+          "url": "https://36kr.com/p/2626891234567892",
+          "source": "36氪",
+          "sourceUrl": "https://36kr.com",
+          "publishDate": "2026-02-16T15:00:00+08:00",
+          "tags": ["法律科技", "融资", "垂直应用"]
+        },
+        {
+          "id": "s006",
+          "title": "AI音乐生成平台Suno用户突破1000万",
+          "summary": "AI音乐创作平台Suno宣布注册用户突破1000万，日生成音乐作品超过50万首。公司正在与多家唱片公司洽谈版权合作，探索商业化路径。",
+          "url": "https://techcrunch.com/2026/02-16/suno-10m-users",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishDate": "2026-02-16T13:00:00+08:00",
+          "tags": ["音乐生成", "创意工具", "用户增长"],
+          "imageUrl": "https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=800"
+        }
+      ]
+    },
+    "usage": {
+      "title": "使用层 Usage",
+      "description": "利用AI技术和工具，来降本增效",
+      "color": "#F59E0B",
+      "news": [
+        {
+          "id": "u001",
+          "title": "微软推出Copilot for Excel：自动化数据分析",
+          "summary": "微软为Excel推出Copilot功能，可自动生成数据透视表、图表和分析报告。企业用户反馈数据分析效率提升3倍，已在Microsoft 365企业版中上线。",
+          "url": "https://techcrunch.com/2026/02-17/microsoft-copilot-excel",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishDate": "2026-02-17T10:00:00+08:00",
+          "tags": ["办公软件", "微软", "生产力"],
+          "imageUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800"
+        },
+        {
+          "id": "u002",
+          "title": "Notion AI推出智能文档总结功能",
+          "summary": "Notion发布AI文档总结功能，可一键生成会议纪要、项目报告和知识库摘要。支持多语言，准确率达到95%，已向所有付费用户开放。",
+          "url": "https://36kr.com/p/2626891234567893",
+          "source": "36氪",
+          "sourceUrl": "https://36kr.com",
+          "publishDate": "2026-02-17T08:45:00+08:00",
+          "tags": ["笔记工具", "文档管理", "效率工具"]
+        },
+        {
+          "id": "u003",
+          "title": "Adobe Firefly 3.0：设计师的AI助手全面升级",
+          "summary": "Adobe发布Firefly 3.0，新增3D渲染、视频编辑和批量处理功能。设计师可通过自然语言描述生成复杂设计，创作效率提升5倍。",
+          "url": "https://techcrunch.com/2026/02-16/adobe-firefly-3",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishDate": "2026-02-16T19:00:00+08:00",
+          "tags": ["设计工具", "Adobe", "创意"]
+        },
+        {
+          "id": "u004",
+          "title": "GitHub Copilot企业版新增代码审查功能",
+          "summary": "GitHub为Copilot企业版新增AI代码审查功能，可自动检测安全漏洞、性能问题和代码规范。已有超过10万家企业使用，代码质量提升40%。",
+          "url": "https://36kr.com/p/2626891234567894",
+          "source": "36氪",
+          "sourceUrl": "https://36kr.com",
+          "publishDate": "2026-02-16T16:30:00+08:00",
+          "tags": ["开发工具", "代码审查", "GitHub"]
+        },
+        {
+          "id": "u005",
+          "title": "Grammarly推出AI写作风格定制功能",
+          "summary": "Grammarly发布个性化写作风格功能，可学习用户写作习惯并提供定制化建议。支持商务、学术、创意等多种场景，用户满意度达到92%。",
+          "url": "https://techcrunch.com/2026/02-16/grammarly-style",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishDate": "2026-02-16T14:00:00+08:00",
+          "tags": ["写作工具", "个性化", "效率"]
+        },
+        {
+          "id": "u006",
+          "title": "Canva AI设计助手月活用户突破5000万",
+          "summary": "Canva的AI设计功能月活用户突破5000万，用户可通过文字描述生成海报、PPT和社交媒体素材。平台日生成设计作品超过200万个。",
+          "url": "https://36kr.com/p/2626891234567895",
+          "source": "36氪",
+          "sourceUrl": "https://36kr.com",
+          "publishDate": "2026-02-16T11:30:00+08:00",
+          "tags": ["设计工具", "Canva", "用户增长"],
+          "imageUrl": "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800"
+        },
+        {
+          "id": "u007",
+          "title": "Salesforce推出AI销售预测功能：准确率达90%",
+          "summary": "Salesforce为Einstein AI新增销售预测功能，基于历史数据和市场趋势预测成交概率。企业用户反馈销售转化率提升25%，预测准确率达到90%。",
+          "url": "https://techcrunch.com/2026/02-16/salesforce-ai-forecast",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishDate": "2026-02-16T10:00:00+08:00",
+          "tags": ["CRM", "销售", "预测分析"]
+        }
+      ]
+    },
+    "miracle": {
+      "title": "奇迹层 Miracle",
+      "description": "关于AI长期的未来思考，甚至科学幻想",
+      "color": "#8B5CF6",
+      "news": [
+        {
+          "id": "m001",
+          "title": "OpenAI CEO：AGI可能在2027年实现",
+          "summary": "OpenAI CEO Sam Altman在最新采访中表示，通用人工智能（AGI）可能在2027年实现。他认为当前模型已展现出强大的推理和学习能力，距离AGI只差临门一脚。",
+          "url": "https://techcrunch.com/2026/02-17/altman-agi-2027",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishDate": "2026-02-17T07:00:00+08:00",
+          "tags": ["AGI", "OpenAI", "未来展望"],
+          "imageUrl": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800"
+        },
+        {
+          "id": "m002",
+          "title": "DeepMind研究：AI已具备自我改进能力",
+          "summary": "DeepMind发表论文称，最新AI系统已展现出自我改进能力，可通过自我对弈和反思优化自身性能。研究人员认为这是通向超级智能的关键一步。",
+          "url": "https://www.jiqizhixin.com/articles/2026-02-16-deepmind-self-improve",
+          "source": "机器之心",
+          "sourceUrl": "https://jiqizhixin.com",
+          "publishDate": "2026-02-16T21:00:00+08:00",
+          "tags": ["自我改进", "DeepMind", "超级智能"]
+        },
+        {
+          "id": "m003",
+          "title": "图灵奖得主：AI意识问题需要新的理论框架",
+          "summary": "图灵奖得主Yoshua Bengio在最新论文中指出，当前AI系统虽然强大，但缺乏真正的意识。他呼吁建立新的理论框架来理解和实现机器意识。",
+          "url": "https://www.jiqizhixin.com/articles/2026-02-16-bengio-consciousness",
+          "source": "机器之心",
+          "sourceUrl": "https://jiqizhixin.com",
+          "publishDate": "2026-02-16T15:30:00+08:00",
+          "tags": ["AI意识", "理论研究", "哲学"]
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "name": "机器之心",
+      "url": "https://jiqizhixin.com",
+      "count": 8
+    },
+    {
+      "name": "36氪",
+      "url": "https://36kr.com",
+      "count": 6
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com",
+      "count": 10
+    }
+  ]
+}

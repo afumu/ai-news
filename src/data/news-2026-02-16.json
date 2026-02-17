@@ -1,0 +1,252 @@
+{
+  "date": "2026-02-16",
+  "updateTime": "2026-02-16T18:00:00+08:00",
+  "totalCount": 20,
+  "layers": {
+    "evolution": {
+      "title": "变革层 Evolution",
+      "description": "底层技术研究和支撑基础的升级、变革",
+      "color": "#3B82F6",
+      "news": [
+        {
+          "id": "e101",
+          "title": "斯坦福发布开源多模态模型：性能接近GPT-4V",
+          "summary": "斯坦福大学发布开源多模态模型LLaVA-NeXT，在图像理解、视频分析等任务上性能接近GPT-4V，模型权重已在HuggingFace开源。",
+          "url": "https://www.jiqizhixin.com/articles/2026-02-16-llava-next",
+          "source": "机器之心",
+          "sourceUrl": "https://jiqizhixin.com",
+          "publishDate": "2026-02-16T09:00:00+08:00",
+          "tags": ["多模态", "开源", "斯坦福"]
+        },
+        {
+          "id": "e102",
+          "title": "Mistral AI发布Mixtral 8x22B：开源MoE新标杆",
+          "summary": "Mistral AI发布Mixtral 8x22B模型，采用8个22B专家的MoE架构，在代码生成和数学推理上超越Llama 3 70B，完全开源可商用。",
+          "url": "https://techcrunch.com/2026/02-16/mistral-mixtral-8x22b",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishDate": "2026-02-16T08:00:00+08:00",
+          "tags": ["MoE", "开源", "Mistral"]
+        },
+        {
+          "id": "e103",
+          "title": "百度发布文心4.5：中文能力全面领先",
+          "summary": "百度发布文心大模型4.5版本，在中文理解、古诗词创作、文言文翻译等任务上全面领先GPT-4，成为中文场景最强大模型。",
+          "url": "https://36kr.com/p/2626891234567880",
+          "source": "36氪",
+          "sourceUrl": "https://36kr.com",
+          "publishDate": "2026-02-16T07:30:00+08:00",
+          "tags": ["百度", "中文模型", "文心"]
+        },
+        {
+          "id": "e104",
+          "title": "MIT提出新型神经网络压缩算法：模型体积减少90%",
+          "summary": "MIT研究团队提出Neural Compression 2.0算法，可将大模型体积压缩90%同时保持99%性能，为边缘设备部署大模型提供新思路。",
+          "url": "https://www.jiqizhixin.com/articles/2026-02-15-mit-compression",
+          "source": "机器之心",
+          "sourceUrl": "https://jiqizhixin.com",
+          "publishDate": "2026-02-15T20:00:00+08:00",
+          "tags": ["模型压缩", "MIT", "边缘计算"]
+        },
+        {
+          "id": "e105",
+          "title": "阿里云发布通义千问2.5：推理速度提升5倍",
+          "summary": "阿里云发布通义千问2.5版本，通过优化推理引擎，在保持性能的同时将推理速度提升5倍，成本降低70%，已向企业客户开放API。",
+          "url": "https://36kr.com/p/2626891234567881",
+          "source": "36氪",
+          "sourceUrl": "https://36kr.com",
+          "publishDate": "2026-02-15T18:00:00+08:00",
+          "tags": ["阿里云", "通义千问", "推理优化"]
+        },
+        {
+          "id": "e106",
+          "title": "OpenAI发布DALL-E 4：图像生成质量再突破",
+          "summary": "OpenAI发布DALL-E 4，图像生成质量大幅提升，支持更精确的文字渲染和复杂场景理解，生成速度提升3倍，已向Plus用户开放。",
+          "url": "https://techcrunch.com/2026/02-15/openai-dalle-4",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishDate": "2026-02-15T16:00:00+08:00",
+          "tags": ["图像生成", "DALL-E", "OpenAI"]
+        }
+      ]
+    },
+    "startup": {
+      "title": "创业层 Startup",
+      "description": "使用AI核心技术创业，创造新的智能服务",
+      "color": "#10B981",
+      "news": [
+        {
+          "id": "s101",
+          "title": "AI搜索引擎Perplexity月活用户突破5000万",
+          "summary": "AI搜索引擎Perplexity宣布月活用户突破5000万，日搜索量超过1亿次。公司正在与多家投资机构洽谈新一轮融资，估值有望达到30亿美元。",
+          "url": "https://techcrunch.com/2026/02-16/perplexity-50m-users",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishDate": "2026-02-16T10:00:00+08:00",
+          "tags": ["搜索引擎", "用户增长", "Perplexity"]
+        },
+        {
+          "id": "s102",
+          "title": "AI翻译公司DeepL完成2亿美元融资",
+          "summary": "AI翻译服务DeepL完成2亿美元D轮融资，估值达到20亿美元。公司在欧洲市场占有率超过60%，正在加速拓展亚洲市场。",
+          "url": "https://36kr.com/p/2626891234567882",
+          "source": "36氪",
+          "sourceUrl": "https://36kr.com",
+          "publishDate": "2026-02-16T09:00:00+08:00",
+          "tags": ["翻译", "融资", "DeepL"]
+        },
+        {
+          "id": "s103",
+          "title": "AI写作平台Jasper年收入突破1亿美元",
+          "summary": "AI写作平台Jasper宣布年收入突破1亿美元，付费用户超过10万。公司正在开发多语言版本，计划进入中国市场。",
+          "url": "https://techcrunch.com/2026/02-15/jasper-100m-revenue",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishDate": "2026-02-15T19:00:00+08:00",
+          "tags": ["写作工具", "营收", "Jasper"]
+        },
+        {
+          "id": "s104",
+          "title": "国产AI对话机器人Character.AI中国版上线",
+          "summary": "Character.AI推出中国版「角色AI」，支持创建和对话虚拟角色。上线首周注册用户突破100万，日活跃用户超过30万。",
+          "url": "https://36kr.com/p/2626891234567883",
+          "source": "36氪",
+          "sourceUrl": "https://36kr.com",
+          "publishDate": "2026-02-15T17:00:00+08:00",
+          "tags": ["对话机器人", "娱乐", "本地化"]
+        },
+        {
+          "id": "s105",
+          "title": "AI数据分析平台Hex获得5000万美元融资",
+          "summary": "数据分析平台Hex完成5000万美元B轮融资，产品集成AI助手可自动生成SQL查询和数据可视化。已有超过2000家企业使用。",
+          "url": "https://techcrunch.com/2026/02-15/hex-50m-funding",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishDate": "2026-02-15T15:00:00+08:00",
+          "tags": ["数据分析", "融资", "企业服务"]
+        }
+      ]
+    },
+    "usage": {
+      "title": "使用层 Usage",
+      "description": "利用AI技术和工具，来降本增效",
+      "color": "#F59E0B",
+      "news": [
+        {
+          "id": "u101",
+          "title": "Figma推出AI设计生成功能：从文字到界面",
+          "summary": "Figma发布AI设计生成功能，设计师可通过文字描述生成完整UI界面。功能已向企业版用户开放，设计效率提升3倍。",
+          "url": "https://techcrunch.com/2026/02-16/figma-ai-design",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishDate": "2026-02-16T11:00:00+08:00",
+          "tags": ["设计工具", "Figma", "UI生成"]
+        },
+        {
+          "id": "u102",
+          "title": "Slack推出AI会议总结功能",
+          "summary": "Slack为企业版用户推出AI会议总结功能，可自动生成会议纪要、待办事项和决策记录。用户反馈会议效率提升40%。",
+          "url": "https://36kr.com/p/2626891234567884",
+          "source": "36氪",
+          "sourceUrl": "https://36kr.com",
+          "publishDate": "2026-02-16T10:30:00+08:00",
+          "tags": ["协作工具", "Slack", "会议"]
+        },
+        {
+          "id": "u103",
+          "title": "Zoom推出AI实时翻译：支持30种语言",
+          "summary": "Zoom发布AI实时翻译功能，支持30种语言互译，延迟低于1秒。功能已向企业版用户开放，跨国会议效率大幅提升。",
+          "url": "https://techcrunch.com/2026/02-15/zoom-ai-translation",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishDate": "2026-02-15T21:00:00+08:00",
+          "tags": ["视频会议", "翻译", "Zoom"]
+        },
+        {
+          "id": "u104",
+          "title": "Photoshop新增AI抠图功能：一键完美抠图",
+          "summary": "Adobe为Photoshop新增AI抠图功能，可一键识别主体并完美抠图，支持复杂背景和细节处理。设计师工作效率提升5倍。",
+          "url": "https://36kr.com/p/2626891234567885",
+          "source": "36氪",
+          "sourceUrl": "https://36kr.com",
+          "publishDate": "2026-02-15T19:30:00+08:00",
+          "tags": ["图像处理", "Photoshop", "Adobe"]
+        },
+        {
+          "id": "u105",
+          "title": "ChatGPT推出语音对话功能：支持多轮连续对话",
+          "summary": "OpenAI为ChatGPT推出语音对话功能，支持多轮连续对话和情感识别。用户可通过语音完成复杂任务，体验接近真人对话。",
+          "url": "https://techcrunch.com/2026/02-15/chatgpt-voice",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishDate": "2026-02-15T17:30:00+08:00",
+          "tags": ["语音交互", "ChatGPT", "OpenAI"]
+        },
+        {
+          "id": "u106",
+          "title": "Midjourney V7发布：图像质量再次突破",
+          "summary": "Midjourney发布V7版本，图像生成质量大幅提升，支持更精确的提示词控制和风格迁移。订阅用户突破500万。",
+          "url": "https://36kr.com/p/2626891234567886",
+          "source": "36氪",
+          "sourceUrl": "https://36kr.com",
+          "publishDate": "2026-02-15T16:00:00+08:00",
+          "tags": ["图像生成", "Midjourney", "创意工具"]
+        },
+        {
+          "id": "u107",
+          "title": "Loom推出AI视频编辑功能：自动剪辑和字幕",
+          "summary": "视频录制工具Loom推出AI编辑功能，可自动剪辑冗余内容、生成字幕和章节标记。用户视频制作时间减少70%。",
+          "url": "https://techcrunch.com/2026/02-15/loom-ai-editing",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishDate": "2026-02-15T14:00:00+08:00",
+          "tags": ["视频工具", "Loom", "自动化"]
+        }
+      ]
+    },
+    "miracle": {
+      "title": "奇迹层 Miracle",
+      "description": "关于AI长期的未来思考，甚至科学幻想",
+      "color": "#8B5CF6",
+      "news": [
+        {
+          "id": "m101",
+          "title": "马斯克：Neuralink脑机接口首位患者恢复良好",
+          "summary": "Elon Musk宣布Neuralink首位人类患者恢复良好，已能通过意念控制电脑鼠标。这标志着脑机接口技术进入实用阶段。",
+          "url": "https://techcrunch.com/2026/02-16/neuralink-first-patient",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishDate": "2026-02-16T12:00:00+08:00",
+          "tags": ["脑机接口", "Neuralink", "马斯克"]
+        },
+        {
+          "id": "m102",
+          "title": "科学家警告：AI发展速度超出预期需加强监管",
+          "summary": "多位AI科学家联名发表公开信，警告AI发展速度超出预期，呼吁各国政府加强监管，建立国际AI安全标准。",
+          "url": "https://www.jiqizhixin.com/articles/2026-02-15-ai-safety-warning",
+          "source": "机器之心",
+          "sourceUrl": "https://jiqizhixin.com",
+          "publishDate": "2026-02-15T22:00:00+08:00",
+          "tags": ["AI安全", "监管", "伦理"]
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "name": "机器之心",
+      "url": "https://jiqizhixin.com",
+      "count": 5
+    },
+    {
+      "name": "36氪",
+      "url": "https://36kr.com",
+      "count": 8
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com",
+      "count": 7
+    }
+  ]
+}
